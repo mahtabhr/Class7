@@ -1,0 +1,130 @@
+/* All Common CSS Start */
+*{
+    margin:0;
+    padding:0;
+    outline:0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+
+ul,ol,li{
+    list-style-type: none;
+}
+.container{
+    width:1170px;
+    margin: 0 auto;
+}
+/*All Common CSS End */
+
+
+/*Header Part Start */
+.headerpart{
+    background: teal;
+}
+.menu{
+    text-align: center;
+}
+.menu ul li{
+    display: inline-block;
+}
+.menu ul li a{
+    padding: 0 20px;
+    text-transform: uppercase;
+    color:white;
+    line-hight: 80px;
+    font-family: "Oswald", sans-serif;
+    font-weight:700;
+    font-size: 20px;
+    Transition: all linier .4s;
+}
+.menu ul li a :hover{
+    color:tomato
+}
+/* Header part End */
+/* Banner Part Start */
+.bannerPart{
+    padding: 250px 0;
+    background: url(../images/01.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.overly {
+    padding:250px 0;
+    background:rgba(0, 0, 0, 0.7);
+}
+.BannerText{
+    text-align: center;
+    color:white;
+    text-transform: uppercase;
+    font-family: "Oswald", sans-serif;
+    font-weight: 800;
+}
+.BannerText h1 {
+    display: inline-block;
+    position: relative;
+}
+.BannerText h1::before{
+    position: absolute;
+    height: 2px;
+    width: 0px;
+    background: red;
+    contant: "";
+    left: 0;
+    bottom: 0;
+    transition: .4s;
+}
+.BannerText h1::after{
+    position: absolute;
+    height: 2px;
+    width: 0px;
+    background: red;
+    contant: "";
+    right: 0;
+    top:0;
+    transition: .4s;
+}
+.BannerText h1:hover ::before{
+    width: 50%;
+}
+.BannerText h1:hover ::after{
+    width: 50%;
+}
+.zpart{
+    /*padding: 250px 0; */
+    height: 800px;
+    background:tomato
+}
+.parents{
+    position: relative;
+}
+.one{
+    background:teal;
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+.two{
+    background:rgb(87, 0, 128);
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    z-index: 99;
+}
+.three{
+    background:rgb(171, 206, 18);
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    z-index: 999;
+}
+/* Banner Part End */
